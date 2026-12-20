@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Aditi Santosh Deshmukh | AI & Data Science Student Portfolio</title>
+<meta name="claude:search" content="Personal developer portfolio of Aditi Santosh Deshmukh, a first-year B.Tech AI and Data Science student. Visitors read about her skills, projects, learning journey and goals, and can use a contact form. Dark futuristic glassmorphism design with blue and purple glow, particles and a light theme toggle.">
+<meta name="description" content="Portfolio of Aditi Santosh Deshmukh, B.Tech AI & Data Science student learning Python, web development and machine learning.">
+<meta property="og:title" content="Aditi Santosh Deshmukh | Aspiring Developer">
+<meta property="og:description" content="Turning curiosity into code, and ideas into innovation.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E%F0%9F%9A%80%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="ld" aria-hidden="true"><div class="grad">ASD</div></div>
+<div id="cur" aria-hidden="true"></div>
+<nav id="nav" aria-label="Main"><div class="wrap nv">
+<a href="#home" class="logo grad" aria-label="ASD home">ASD</a>
+<div class="links" id="links"></div>
+<div style="display:flex;gap:8px;align-items:center">
+<a href="#" class="btn p rs" id="resume" style="min-height:42px;padding:0 16px;font-size:.85rem">Download Resume</a>
+<button class="ic" id="theme" aria-label="Toggle light or dark theme">☀</button>
+<button class="ic burger" id="bg" aria-label="Open menu" aria-expanded="false">☰</button>
+</div></div></nav>
+
+<main>
+<section id="home"><canvas id="cv" aria-hidden="true"></canvas>
+<div class="glow" style="background:var(--blue);top:-120px;left:-160px"></div><div class="glow" style="background:var(--pur);bottom:-160px;right:-120px"></div>
+<div class="wrap hg"><div>
+<p class="name mono" id="hn"></p>
+<h1><span class="grad">Turning Curiosity Into Code,</span> And Ideas Into Innovation.</h1>
+<div class="role" aria-live="off"><span id="ty"></span><i></i></div>
+<p class="intro" id="hi"></p>
+<div class="ctas"><a class="btn p" href="#journey">Explore My Journey</a><a class="btn" href="#contact">Let’s Connect</a></div>
+<div class="stat"><span class="dot"></span><span id="hs"></span></div>
+</div>
+<div class="pw"><div class="pf"><img class="ph" alt="Portrait of Aditi Santosh Deshmukh" width="560" height="700"></div>
+<span class="fl" style="top:6%;left:-4%">&lt;Python/&gt;</span><span class="fl" style="top:46%;right:-5%">AIDS</span><span class="fl" style="bottom:8%;left:-6%">{ code }</span></div></div>
+<div class="sd" aria-hidden="true"></div></section>
+
+<section id="about"><div class="wrap">
+<h2 class="rv">Beyond The Code.</h2>
+<div class="ab"><div class="rv"><div class="pf"><img class="ph" alt="Aditi Santosh Deshmukh" loading="lazy" width="560" height="700"></div></div>
+<div class="rv" id="abt"></div></div></div></section>
+
+<section id="skills"><div class="wrap">
+<h2 class="rv">My Technology Stack.</h2><p class="lead rv">Honest levels, no inflated percentages. I update these as I grow.</p>
+<div class="grid sk" id="sk"></div></div></section>
+
+<section id="projects" hidden><div class="wrap">
+<h2 class="rv">Projects That Turn Ideas Into Reality.</h2><p class="lead rv">Select a card for the full details. New projects are added in one list in the data file.</p>
+<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(300px,1fr))" id="pj"></div></div></section>
+
+<section id="journey"><div class="wrap">
+<h2 class="rv">Learning Today. Building Tomorrow.</h2><p class="lead rv">Learning stages and goals, shown honestly. Dashed markers are future plans.</p>
+<div class="tl" id="tl"></div></div></section>
+
+<section id="education"><div class="wrap">
+<h2 class="rv">My Academic Foundation.</h2><div class="card ed rv" id="edu" style="margin-top:30px"></div></div></section>
+
+<section id="goals"><div class="wrap">
+<h2 class="rv">Building The Developer I Want To Become.</h2>
+<div class="grid gn" id="gn" style="margin-top:30px"></div>
+<blockquote class="quote rv">“Every expert was once a beginner. I’m building my future one skill, one project, and one idea at a time.”</blockquote></div></section>
+
+<section id="achievements"><div class="wrap">
+<h2 class="rv">Certifications And Achievements.</h2><p class="lead rv">Nothing here is invented. Entries appear once added to the data file.</p>
+<div class="grid" id="ach"></div></div></section>
+
+<section id="exploring"><div class="wrap">
+<h2 class="rv">Currently Exploring.</h2><p class="lead rv mono">Always Learning. Always Improving.</p>
+<div class="grid ex" id="ex"></div></div></section>
+
+<section id="contact"><div class="wrap">
+<h2 class="rv">Have An Idea? Let’s Build Something.</h2>
+<p class="lead rv">I’m always excited to learn, explore new technologies, and connect with people who share an interest in innovation and development.</p>
+<div class="cg"><div class="cl rv" id="cl"></div>
+<form id="f" novalidate class="card rv">
+<div><label for="n">Full name</label><input id="n" autocomplete="name"><div class="er" data-e="n"></div></div>
+<div><label for="e">Email address</label><input id="e" type="email" autocomplete="email"><div class="er" data-e="e"></div></div>
+<div><label for="s">Subject</label><input id="s"><div class="er" data-e="s"></div></div>
+<div><label for="m">Message</label><textarea id="m" rows="5"></textarea><div class="er" data-e="m"></div></div>
+<button class="btn p" type="submit">Send message</button><div id="ok" role="status"></div>
+</form></div></div></section>
+</main>
+
+<footer><div class="wrap">
+<div class="fg"><div><a href="#home" class="logo grad">ASD</a><p><b>Aditi Santosh Deshmukh</b></p><p>AI &amp; Data Science Student | Aspiring Developer</p></div>
+<div><p class="tag">Quick links</p><div class="fn" id="fn" style="max-width:360px"></div></div>
+<div><p class="tag">Social</p><div class="fn" id="fs"></div></div></div>
+<p class="cls grad">Driven By Curiosity. Powered By Creativity. Focused On Growth.</p>
+<p class="mono" style="font-size:.78rem">© <span id="yr"></span> Aditi Santosh Deshmukh. All rights reserved.</p></div></footer>
+<button class="ic" id="top" aria-label="Back to top">↑</button>
+<div class="md" id="md" role="dialog" aria-modal="true" aria-label="Project details"><div class="mb" id="mb"></div></div>
+
+<script src="script.js"></script>
+</body>
+</html>
