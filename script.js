@@ -3,7 +3,7 @@
    Text in [square brackets] is a placeholder: replace it.
    Empty "" links hide their buttons. Never add what isn't true.
    ========================================================= */
-const PHOTO="images/profile.jpg"; // profile photo (embedded). To swap, replace this string with a new image URL.
+const PHOTO="profile.jpg"; // profile photo (embedded). To swap, replace this string with a new image URL.
 const D={
  name:"Aditi Santosh Deshmukh",
  roles:["AI & Data Science Student","Aspiring Developer","Python Learner","Future Software Engineer"],
